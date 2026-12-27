@@ -12,7 +12,7 @@ av>=14,<16                 # PyAV 19 ломает faster-whisper (metadata_error
 # (см. первые строки sensors/audio_watcher.py, output/voice.py, main.py).
 # installer.bat это проверяет.
 mss>=10.0.0
-soundcard>=0.4.3
+soundcard>=0.4.6
 webrtcvad-wheels>=0.2.3
 Pillow>=10.0.0
 PyQt6>=6.7.0
