@@ -1,0 +1,25 @@
+# GPU-сборка (RTX 50xx, Blackwell, sm_120). Torch ставится с индексом cu128:
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu128
+# остальное ставится обычно:
+#   pip install -r requirements.txt
+
+torch>=2.7.0
+torchaudio>=2.7.0
+faster-whisper>=1.2.0
+av>=14,<16                 # PyAV 19 ломает faster-whisper (metadata_errors)
+# CUDA-либы берём из torch (единая версия для torch + CTranslate2).
+# cuda_bootstrap.py должен быть импортирован ДО faster_whisper и torch
+# (см. первые строки sensors/audio_watcher.py, output/voice.py, main.py).
+# installer.bat это проверяет.
+mss>=10.0.0
+soundcard>=0.4.3
+webrtcvad-wheels>=0.2.3
+Pillow>=10.0.0
+PyQt6>=6.7.0
+pynvml>=12.0.0
+openai>=1.40.0
+python-dotenv>=1.0.0
+PyYAML>=6.0
+requests>=2.32.0
+pytest>=8.0
+duckduckgo-search>=6.0

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c1023"/>
+      <stop offset="0.55" stop-color="#19204a"/>
+      <stop offset="1" stop-color="#153c52"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#67e8f9" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#67e8f9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="28" fill="url(#bg)"/>
+  <circle cx="945" cy="150" r="170" fill="url(#glow)"/>
+  <g fill="none" stroke="#67e8f9" opacity="0.55">
+    <circle cx="945" cy="150" r="92" stroke-width="2"/>
+    <circle cx="945" cy="150" r="62" stroke-width="2" stroke-dasharray="8 12"/>
+    <path d="M823 150H1067M945 28V272" stroke-width="1" opacity="0.45"/>
+  </g>
+  <path d="M945 87 L1000 118 L1000 182 L945 213 L890 182 L890 118 Z" fill="#111a3c" stroke="#a5f3fc" stroke-width="3"/>
+  <circle cx="945" cy="150" r="18" fill="#a5f3fc"/>
+  <text x="76" y="138" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="8">RAFAIL</text>
+  <text x="82" y="190" fill="#b8c7ed" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" letter-spacing="2">LOCAL  •  PROACTIVE  •  EXTENSIBLE</text>
+  <rect x="82" y="218" width="152" height="5" rx="2.5" fill="#67e8f9"/>
+</svg>
