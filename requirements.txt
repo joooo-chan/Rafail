@@ -6,7 +6,7 @@
 torch>=2.7.0
 torchaudio>=2.7.0
 faster-whisper>=1.2.0
-av>=14,<16                 # PyAV 19 ломает faster-whisper (metadata_errors)
+av>=19.1.0,<20                 # PyAV 19 ломает faster-whisper (metadata_errors)
 # CUDA-либы берём из torch (единая версия для torch + CTranslate2).
 # cuda_bootstrap.py должен быть импортирован ДО faster_whisper и torch
 # (см. первые строки sensors/audio_watcher.py, output/voice.py, main.py).
